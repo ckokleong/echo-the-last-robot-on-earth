@@ -8,7 +8,7 @@
 <title>ECHO — The Last Robot on Earth</title>
 <style>
 :root{color-scheme:dark;--bg:#07111f;--panel:#0d1b2b;--panel2:#102238;--line:#1d354a;--text:#e9f4fb;--muted:#91a9bc;--cyan:#5ce1e6;--blue:#69a9ff;--lime:#a8e6a1;--amber:#ffc978;--red:#ff7f87}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -15%,#12334d 0,transparent 42%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;min-height:100vh}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}.mono{font-family:"DM Mono",monospace}.app{max-width:1450px;margin:auto;padding:20px clamp(14px,3vw,40px) 36px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:30px}.brand{display:flex;gap:12px;align-items:center}.brandmark{width:38px;height:38px;display:grid;place-items:center;border:1px solid #34717c;border-radius:12px;color:var(--cyan);background:#102c3b;box-shadow:0 0 24px #42dbe21c;font-size:20px}.brandname{font-size:13px;font-weight:800;letter-spacing:.13em}.brandname small{display:block;color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.13em;margin-top:3px}.top-meta{display:flex;gap:9px;align-items:center}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#b9cddd;font:11px "DM Mono",monospace;background:#0a1725}.pill strong{color:var(--cyan);font-weight:500}.screen{display:none}.screen.active{display:block;animation:rise .35s ease}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.eyebrow{font:11px "DM Mono",monospace;color:var(--cyan);letter-spacing:.17em;text-transform:uppercase}.hero{max-width:900px;margin:6vh auto 0;text-align:center;padding:24px 12px}.hero h1{font-size:clamp(44px,9vw,100px);line-height:.98;letter-spacing:-.075em;margin:19px 0 8px}.hero h1 span{display:block;color:var(--cyan)}.hero-sub{font-size:clamp(14px,2vw,18px);color:#acc0d0;line-height:1.75;max-width:640px;margin:22px auto 26px}.hero-card{max-width:720px;margin:0 auto 24px;padding:17px 20px;text-align:left;background:linear-gradient(110deg,#102439,#0b1928);border:1px solid var(--line);border-radius:14px;display:flex;gap:15px;align-items:flex-start}.avatar{flex:0 0 36px;height:36px;border-radius:11px;display:grid;place-items:center;background:#163748;color:var(--cyan);font:11px "DM Mono",monospace}.hero-card p{margin:0;color:#ccdae5;font-size:13px;line-height:1.7}.hero-card b{color:var(--cyan);font:11px "DM Mono",monospace;letter-spacing:.08em}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.btn{border:1px solid #28465c;background:#11263a;border-radius:10px;padding:12px 18px;font-size:12px;font-weight:800;transition:.18s}.btn:hover{border-color:#4ebec6;transform:translateY(-1px);background:#153148}.btn.primary{background:linear-gradient(135deg,#57dce0,#4ba5de);border:0;color:#06131e;box-shadow:0 8px 24px #45cbd42b}.btn.primary:hover{background:#84eef0}.btn.subtle{background:transparent;color:#a8bfd0}.footnote{color:#71889b;font:10px "DM Mono",monospace;margin-top:21px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:0 0 18px}.section-head h2{margin:7px 0 0;font-size:clamp(24px,4vw,36px);letter-spacing:-.04em}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.chapter{background:linear-gradient(145deg,#102236,#0b1725);border:1px solid var(--line);border-radius:14px;padding:18px;min-height:168px;position:relative;overflow:hidden}.chapter.current{border-color:#3eabb0;box-shadow:inset 0 0 30px #4cd8df0a}.chapter.locked{opacity:.52}.chapter .number{font:11px "DM Mono",monospace;color:var(--cyan)}.chapter h3{margin:15px 0 7px;font-size:17px}.chapter p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}.chapter .lock{position:absolute;right:17px;top:17px;color:#7890a3;font-size:13px}.chapter-footer{display:flex;justify-content:space-between;align-items:center;margin-top:24px}.game-layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:14px;align-items:start}.game-main{min-width:0}.missionbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.mission-title h2{font-size:19px;margin:4px 0 0}.mission-title .eyebrow{font-size:9px}.map-wrap{background:#091522;border:1px solid #24445a;border-radius:15px;overflow:hidden;position:relative;box-shadow:0 18px 48px #0005}.map-top{position:absolute;left:15px;right:15px;top:12px;display:flex;justify-content:space-between;z-index:1;pointer-events:none}.map-label{font:10px "DM Mono",monospace;color:#93acbf;text-shadow:0 1px 5px #000}.canvas-wrap{width:100%;aspect-ratio:960/600}.canvas-wrap canvas{display:block;width:100%;height:100%}.map-caption{display:flex;justify-content:space-between;gap:10px;padding:9px 13px;border-top:1px solid #183044;color:#829bae;font:10px "DM Mono",monospace}.sidebar{display:grid;gap:12px}.panel{background:linear-gradient(145deg,#0f2031,#0b1724);border:1px solid var(--line);border-radius:13px;padding:14px}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.panel-head h3{font-size:11px;letter-spacing:.1em;margin:0;text-transform:uppercase}.status-dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 10px var(--lime)}.status{display:flex;align-items:center;gap:7px;color:var(--lime);font:10px "DM Mono",monospace}.statline{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #1a2e40;color:#91a8ba;font-size:11px}.statline strong{color:#d9e8f2;font:11px "DM Mono",monospace}.battery{height:5px;background:#1a3043;border-radius:4px;overflow:hidden;margin:5px 0 2px}.battery i{height:100%;display:block;width:100%;background:linear-gradient(90deg,#57dce0,#a8e6a1);border-radius:4px}.sensor{display:flex;align-items:center;gap:12px}.sensor-gauge{width:60px;height:60px;border-radius:50%;border:1px solid #2a5368;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#17394a,#0d1b29 70%)}.sensor-gauge:before{content:"";position:absolute;inset:5px;border:1px dashed #396c7c;border-radius:50%}.sensor-gauge b{font:12px "DM Mono",monospace;color:var(--cyan)}.sensor-text{font-size:11px;color:#a6bbc9;line-height:1.6}.sensor-text strong{display:block;color:#e3edf4;font-size:12px}.oracle{display:flex;gap:10px}.oracle .avatar{width:30px;height:30px;flex-basis:30px;font-size:9px}.oracle-copy{color:#b4c7d5;font-size:11px;line-height:1.65}.oracle-copy b{display:block;color:var(--cyan);font:10px "DM Mono",monospace;margin-bottom:4px}.oracle-copy p{margin:0}.oracle-actions{display:flex;gap:6px;margin-top:11px}.tiny-btn{border:1px solid #294459;background:#102338;border-radius:7px;padding:7px 9px;color:#b5c9d8;font-size:10px}.tiny-btn:hover{border-color:var(--cyan);color:var(--cyan)}.controls{display:grid;grid-template-columns:1fr 1fr;gap:7px}.control-key{background:#102338;border:1px solid #294459;border-radius:8px;padding:9px 6px;color:#c5d6e2;font-size:10px}.control-key:hover,.control-key.held{background:#16394a;border-color:#56cfd4}.control-key.stop{grid-column:span 2;color:#ffadb1;border-color:#613d48;background:#281922}.keycap{font:10px "DM Mono",monospace;color:var(--cyan);margin-right:5px}.control-note{grid-column:span 2;color:#768fa2;font:9px "DM Mono",monospace;text-align:center;margin-top:2px}.progress-track{height:4px;border-radius:3px;background:#1c3041;margin-top:10px}.progress-track i{height:100%;display:block;width:0;background:var(--cyan);transition:width .2s}.modal-backdrop{display:none;position:fixed;inset:0;background:#030a11d9;z-index:5;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{width:min(620px,100%);max-height:85vh;overflow:auto;background:#0d1b2a;border:1px solid #31546c;border-radius:17px;padding:23px;box-shadow:0 25px 100px #0009}.modal h2{margin:7px 0 9px;font-size:25px;letter-spacing:-.04em}.modal p{color:#aec2d1;line-height:1.7;font-size:13px}.modal-foot{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.module-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:15px}.module-card{background:#102438;border:1px solid #234257;border-radius:10px;padding:12px;text-align:left}.module-card strong{display:block;color:var(--cyan);font-size:11px;margin-bottom:5px}.module-card span{color:#91a9bb;font-size:10px;line-height:1.5}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;transition:.2s;background:#122d3d;border:1px solid #3b8c91;color:#d9f9f6;padding:10px 15px;border-radius:9px;font-size:11px;z-index:8;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.success-badge{color:var(--lime);font:11px "DM Mono",monospace}.screen-reader{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -15%,#12334d 0,transparent 42%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;min-height:100vh}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}.mono{font-family:"DM Mono",monospace}.app{max-width:1450px;margin:auto;padding:20px clamp(14px,3vw,40px) 36px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:30px}.brand{display:flex;gap:12px;align-items:center}.brandmark{width:38px;height:38px;display:grid;place-items:center;border:1px solid #34717c;border-radius:12px;color:var(--cyan);background:#102c3b;box-shadow:0 0 24px #42dbe21c;font-size:20px}.brandname{font-size:13px;font-weight:800;letter-spacing:.13em}.brandname small{display:block;color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.13em;margin-top:3px}.top-meta{display:flex;gap:9px;align-items:center}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#b9cddd;font:11px "DM Mono",monospace;background:#0a1725}.pill strong{color:var(--cyan);font-weight:500}.screen{display:none}.screen.active{display:block;animation:rise .35s ease}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.eyebrow{font:11px "DM Mono",monospace;color:var(--cyan);letter-spacing:.17em;text-transform:uppercase}.hero{max-width:900px;margin:6vh auto 0;text-align:center;padding:24px 12px}.hero h1{font-size:clamp(44px,9vw,100px);line-height:.98;letter-spacing:-.075em;margin:19px 0 8px}.hero h1 span{display:block;color:var(--cyan)}.hero-sub{font-size:clamp(14px,2vw,18px);color:#acc0d0;line-height:1.75;max-width:640px;margin:22px auto 26px}.hero-card{max-width:720px;margin:0 auto 24px;padding:17px 20px;text-align:left;background:linear-gradient(110deg,#102439,#0b1928);border:1px solid var(--line);border-radius:14px;display:flex;gap:15px;align-items:flex-start}.avatar{flex:0 0 36px;height:36px;border-radius:11px;display:grid;place-items:center;background:#163748;color:var(--cyan);font:11px "DM Mono",monospace}.hero-card p{margin:0;color:#ccdae5;font-size:13px;line-height:1.7}.hero-card b{color:var(--cyan);font:11px "DM Mono",monospace;letter-spacing:.08em}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.btn{border:1px solid #28465c;background:#11263a;border-radius:10px;padding:12px 18px;font-size:12px;font-weight:800;transition:.18s}.btn:hover{border-color:#4ebec6;transform:translateY(-1px);background:#153148}.btn.primary{background:linear-gradient(135deg,#57dce0,#4ba5de);border:0;color:#06131e;box-shadow:0 8px 24px #45cbd42b}.btn.primary:hover{background:#84eef0}.btn.subtle{background:transparent;color:#a8bfd0}.footnote{color:#71889b;font:10px "DM Mono",monospace;margin-top:21px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:0 0 18px}.section-head h2{margin:7px 0 0;font-size:clamp(24px,4vw,36px);letter-spacing:-.04em}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.chapter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.chapter{background:linear-gradient(145deg,#102236,#0b1725);border:1px solid var(--line);border-radius:14px;padding:18px;min-height:168px;position:relative;overflow:hidden}.chapter.current{border-color:#3eabb0;box-shadow:inset 0 0 30px #4cd8df0a}.chapter.locked{opacity:.52;cursor:not-allowed}.chapter.available{cursor:pointer;transition:.18s}.chapter.available:hover{border-color:var(--cyan);transform:translateY(-2px)}.chapter .number{font:11px "DM Mono",monospace;color:var(--cyan)}.chapter h3{margin:15px 0 7px;font-size:17px}.chapter p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}.chapter .lock{position:absolute;right:17px;top:17px;color:#7890a3;font-size:13px}.chapter-footer{display:flex;justify-content:space-between;align-items:center;margin-top:24px}.chapter{text-align:left;color:inherit;font:inherit;width:100%}.game-layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:14px;align-items:start}.game-main{min-width:0}.missionbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.mission-title h2{font-size:19px;margin:4px 0 0}.mission-title .eyebrow{font-size:9px}.map-wrap{background:#091522;border:1px solid #24445a;border-radius:15px;overflow:hidden;position:relative;box-shadow:0 18px 48px #0005}.map-top{position:absolute;left:15px;right:15px;top:12px;display:flex;justify-content:space-between;z-index:1;pointer-events:none}.map-label{font:10px "DM Mono",monospace;color:#93acbf;text-shadow:0 1px 5px #000}.canvas-wrap{width:100%;aspect-ratio:960/600}.canvas-wrap canvas{display:block;width:100%;height:100%}.map-caption{display:flex;justify-content:space-between;gap:10px;padding:9px 13px;border-top:1px solid #183044;color:#829bae;font:10px "DM Mono",monospace}.sidebar{display:grid;gap:12px}.panel{background:linear-gradient(145deg,#0f2031,#0b1724);border:1px solid var(--line);border-radius:13px;padding:14px}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.panel-head h3{font-size:11px;letter-spacing:.1em;margin:0;text-transform:uppercase}.status-dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 10px var(--lime)}.status{display:flex;align-items:center;gap:7px;color:var(--lime);font:10px "DM Mono",monospace}.statline{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-top:1px solid #1a2e40;color:#91a8ba;font-size:11px}.statline strong{color:#d9e8f2;font:11px "DM Mono",monospace}.battery{height:5px;background:#1a3043;border-radius:4px;overflow:hidden;margin:5px 0 2px}.battery i{height:100%;display:block;width:100%;background:linear-gradient(90deg,#57dce0,#a8e6a1);border-radius:4px}.sensor{display:flex;align-items:center;gap:12px}.sensor-gauge{width:60px;height:60px;border-radius:50%;border:1px solid #2a5368;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#17394a,#0d1b29 70%)}.sensor-gauge:before{content:"";position:absolute;inset:5px;border:1px dashed #396c7c;border-radius:50%}.sensor-gauge b{font:12px "DM Mono",monospace;color:var(--cyan)}.sensor-text{font-size:11px;color:#a6bbc9;line-height:1.6}.sensor-text strong{display:block;color:#e3edf4;font-size:12px}.oracle{display:flex;gap:10px}.oracle .avatar{width:30px;height:30px;flex-basis:30px;font-size:9px}.oracle-copy{color:#b4c7d5;font-size:11px;line-height:1.65}.oracle-copy b{display:block;color:var(--cyan);font:10px "DM Mono",monospace;margin-bottom:4px}.oracle-copy p{margin:0}.oracle-actions{display:flex;gap:6px;margin-top:11px}.tiny-btn{border:1px solid #294459;background:#102338;border-radius:7px;padding:7px 9px;color:#b5c9d8;font-size:10px}.tiny-btn:hover{border-color:var(--cyan);color:var(--cyan)}.controls{display:grid;grid-template-columns:1fr 1fr;gap:7px}.control-key{background:#102338;border:1px solid #294459;border-radius:8px;padding:9px 6px;color:#c5d6e2;font-size:10px}.control-key:hover,.control-key.held{background:#16394a;border-color:#56cfd4}.control-key.stop{grid-column:span 2;color:#ffadb1;border-color:#613d48;background:#281922}.keycap{font:10px "DM Mono",monospace;color:var(--cyan);margin-right:5px}.control-note{grid-column:span 2;color:#768fa2;font:9px "DM Mono",monospace;text-align:center;margin-top:2px}.progress-track{height:4px;border-radius:3px;background:#1c3041;margin-top:10px}.progress-track i{height:100%;display:block;width:0;background:var(--cyan);transition:width .2s}.modal-backdrop{display:none;position:fixed;inset:0;background:#030a11d9;z-index:5;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{width:min(620px,100%);max-height:85vh;overflow:auto;background:#0d1b2a;border:1px solid #31546c;border-radius:17px;padding:23px;box-shadow:0 25px 100px #0009}.modal h2{margin:7px 0 9px;font-size:25px;letter-spacing:-.04em}.modal p{color:#aec2d1;line-height:1.7;font-size:13px}.modal-foot{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.module-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:15px}.module-card{background:#102438;border:1px solid #234257;border-radius:10px;padding:12px;text-align:left}.module-card strong{display:block;color:var(--cyan);font-size:11px;margin-bottom:5px}.module-card span{color:#91a9bb;font-size:10px;line-height:1.5}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;transition:.2s;background:#122d3d;border:1px solid #3b8c91;color:#d9f9f6;padding:10px 15px;border-radius:9px;font-size:11px;z-index:8;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}.success-badge{color:var(--lime);font:11px "DM Mono",monospace}.screen-reader{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:900px){.game-layout{grid-template-columns:minmax(0,1fr) 270px}.chapter-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.app{padding:14px 12px 25px}.topbar{margin-bottom:20px}.top-meta .pill:first-child{display:none}.game-layout{grid-template-columns:1fr}.sidebar{grid-template-columns:1fr 1fr}.sidebar .panel.oracle-panel{grid-column:span 2}.missionbar{align-items:flex-end}.chapter-grid{grid-template-columns:1fr 1fr}.chapter{min-height:155px;padding:14px}.section-head{align-items:flex-start}.section-head .btn{padding:9px 11px}.map-caption{font-size:8px}.hero{margin-top:4vh}}
 @media(max-width:420px){.sidebar{grid-template-columns:1fr}.sidebar .panel.oracle-panel{grid-column:auto}.chapter-grid{grid-template-columns:1fr}.chapter{min-height:120px}.top-meta .pill{padding:7px 9px;font-size:9px}.brandname{font-size:11px}}
@@ -36,12 +36,12 @@
   <section id="chapters" class="screen" aria-label="Chapter selection">
     <div class="section-head"><div><div class="eyebrow">CAMPAIGN // ECHO-7 ARCHIVE</div><h2>Choose your mission</h2><p>The station is coming back online, one step at a time.</p></div><button class="btn subtle" data-screen="menu">← MAIN MENU</button></div>
     <div class="chapter-grid">
-      <article class="chapter current"><span class="number">CHAPTER 01 · AVAILABLE</span><h3>Awakening</h3><p>Teach ECHO to move, sense nearby obstacles, and reach the charging station.</p></article>
-      <article class="chapter locked"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 02</span><h3>The Eyes</h3><p>Learn how a robot detects and understands objects.</p></article>
-      <article class="chapter locked"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 03</span><h3>The Explorer</h3><p>Map an unknown place and estimate where ECHO is.</p></article>
-      <article class="chapter locked"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 04</span><h3>The Navigator</h3><p>Plan a safe route through changing obstacles.</p></article>
-      <article class="chapter locked"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 05</span><h3>The Helper</h3><p>Pick up and deliver the right supplies.</p></article>
-      <article class="chapter locked"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 06</span><h3>Final Mission</h3><p>Restore the station with autonomous intelligence.</p></article>
+      <button class="chapter current available" data-chapter="1"><span class="number">CHAPTER 01 · AVAILABLE</span><h3>Awakening</h3><p>Teach ECHO to move, sense nearby obstacles, and reach the charging station.</p></button>
+      <button class="chapter locked" data-chapter="2" aria-disabled="true"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 02</span><h3>The Eyes</h3><p>Detect the emergency package, identify its colour, and deliver it safely.</p></button>
+      <button class="chapter locked" data-chapter="3" aria-disabled="true"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 03</span><h3>The Explorer</h3><p>Scan landmarks, build a map, and localise ECHO in an unknown lab.</p></button>
+      <button class="chapter locked" data-chapter="4" aria-disabled="true"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 04</span><h3>The Navigator</h3><p>Calculate an A* route and let ECHO navigate to the medical centre.</p></button>
+      <button class="chapter locked" data-chapter="5" aria-disabled="true"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 05</span><h3>The Helper</h3><p>Collect the correct medicine and deliver it to the patient station.</p></button>
+      <button class="chapter locked" data-chapter="6" aria-disabled="true"><span class="lock">▣ LOCKED</span><span class="number">CHAPTER 06</span><h3>Final Mission</h3><p>Explore, identify, collect components, avoid a moving hazard, and restore ECHO-7.</p></button>
     </div>
     <div class="chapter-footer"><span class="footnote">ALL CHAPTERS FOLLOW THE SAME STORY. MORE MISSIONS WILL UNLOCK AS ECHO LEARNS.</span><button class="btn primary" id="launchChapter">ENTER CHAPTER 01 →</button></div>
   </section>
@@ -49,15 +49,15 @@
   <section id="game" class="screen" aria-label="Chapter 1 game">
     <div class="game-layout">
       <div class="game-main">
-        <div class="missionbar"><div class="mission-title"><div class="eyebrow">CHAPTER 01 // AWAKENING</div><h2>Teach Me to Move</h2></div><div class="actions"><button class="tiny-btn" id="pauseBtn" aria-label="Pause game">Ⅱ PAUSE</button><button class="tiny-btn" id="menuBtn">↩ MENU</button></div></div>
-        <div class="map-wrap"><div class="map-top"><span class="map-label">ECHO-7 / LABORATORY A</span><span class="map-label">LIVE SIMULATION ●</span></div><div class="canvas-wrap"><canvas id="world" width="960" height="600" aria-label="Top-down view of ECHO navigating a laboratory"></canvas></div><div class="map-caption"><span>W / ↑ FORWARD &nbsp;·&nbsp; S / ↓ REVERSE &nbsp;·&nbsp; A D / ← → ROTATE</span><span>SPACE // EMERGENCY STOP</span></div></div>
+        <div class="missionbar"><div class="mission-title"><div class="eyebrow" id="chapterEyebrow">CHAPTER 01 // AWAKENING</div><h2 id="missionHeading">Teach Me to Move</h2></div><div class="actions"><button class="tiny-btn" id="pauseBtn" aria-label="Pause game">Ⅱ PAUSE</button><button class="tiny-btn" id="menuBtn">↩ MENU</button></div></div>
+        <div class="map-wrap"><div class="map-top"><span class="map-label" id="mapName">ECHO-7 / LABORATORY A</span><span class="map-label">LIVE SIMULATION ●</span></div><div class="canvas-wrap"><canvas id="world" width="960" height="600" aria-label="Top-down view of ECHO navigating a laboratory"></canvas></div><div class="map-caption"><span>W / ↑ FORWARD &nbsp;·&nbsp; S / ↓ REVERSE &nbsp;·&nbsp; A D / ← → ROTATE</span><span>SPACE // EMERGENCY STOP</span></div></div>
         <div class="progress-track" aria-label="Mission progress"><i id="progressBar"></i></div>
       </div>
       <aside class="sidebar">
-        <section class="panel"><div class="panel-head"><h3>ECHO STATUS</h3><span class="status"><i class="status-dot"></i><span id="robotStatus">ONLINE</span></span></div><div class="statline"><span>Mode</span><strong id="modeReadout">MANUAL</strong></div><div class="statline"><span>Battery</span><strong>94%</strong></div><div class="battery"><i></i></div><div class="statline"><span>Collisions</span><strong id="collisionCount">00</strong></div><div class="statline"><span>Mission</span><strong id="missionPercent">0%</strong></div></section>
+        <section class="panel"><div class="panel-head"><h3>ECHO STATUS</h3><span class="status"><i class="status-dot"></i><span id="robotStatus">ONLINE</span></span></div><div class="statline"><span>Mode</span><strong id="modeReadout">MANUAL</strong></div><div class="statline"><span>Battery</span><strong id="batteryReadout">94%</strong></div><div class="battery"><i id="batteryFill"></i></div><div class="statline"><span>Collisions</span><strong id="collisionCount">00</strong></div><div class="statline"><span>Mission</span><strong id="missionPercent">0%</strong></div></section>
         <section class="panel"><div class="panel-head"><h3>PROXIMITY SENSOR</h3><span class="eyebrow" style="font-size:8px">FRONT IR</span></div><div class="sensor"><div class="sensor-gauge"><b id="distanceValue">—</b></div><div class="sensor-text"><strong id="sensorLabel">Awaiting movement</strong><span>nearest obstacle ahead</span></div></div></section>
         <section class="panel oracle-panel"><div class="panel-head"><h3>ORACLE // FIELD NOTES</h3><span class="eyebrow" style="font-size:8px">GUIDANCE ON</span></div><div class="oracle"><div class="avatar">ORC</div><div class="oracle-copy"><b id="oracleTitle">BOOT SEQUENCE</b><p id="oracleText">ECHO is awake, but its motors are new. Hold W or ↑ to move forward; A and D rotate. The cyan beam shows what the proximity sensor can detect.</p></div></div><div class="oracle-actions"><button class="tiny-btn" id="hintBtn">GIVE ME A HINT</button><button class="tiny-btn" id="brainOpen">AI BRAIN</button></div></section>
-        <section class="panel"><div class="panel-head"><h3>DRIVE ECHO</h3><span class="eyebrow" style="font-size:8px">HOLD TO MOVE</span></div><div class="controls"><button class="control-key" data-key="w"><span class="keycap">W / ↑</span>Forward</button><button class="control-key" data-key="s"><span class="keycap">S / ↓</span>Reverse</button><button class="control-key" data-key="a"><span class="keycap">A / ←</span>Turn left</button><button class="control-key" data-key="d"><span class="keycap">D / →</span>Turn right</button><button class="control-key stop" id="stopBtn">■ &nbsp; EMERGENCY STOP <span class="keycap">(SPACE)</span></button><div class="control-note">REACH THE CYAN CHARGING DOCK</div></div></section>
+        <section class="panel"><div class="panel-head"><h3>MISSION ACTIONS</h3><span class="eyebrow" style="font-size:8px">SIMULATED AI</span></div><div class="controls"><button class="control-key action-button" id="actionBtn">◎ SCAN AREA</button><button class="control-key action-button" id="planBtn">⌁ PLAN ROUTE</button><button class="control-key" data-key="w"><span class="keycap">W / ↑</span>Forward</button><button class="control-key" data-key="s"><span class="keycap">S / ↓</span>Reverse</button><button class="control-key" data-key="a"><span class="keycap">A / ←</span>Turn left</button><button class="control-key" data-key="d"><span class="keycap">D / →</span>Turn right</button><button class="control-key stop" id="stopBtn">■ &nbsp; EMERGENCY STOP <span class="keycap">(SPACE)</span></button><div class="control-note" id="objectiveNote">REACH THE CYAN CHARGING DOCK</div></div></section>
         <div class="actions" style="justify-content:flex-start"><button class="tiny-btn" id="restartBtn">↻ RESTART MISSION</button></div>
       </aside>
     </div>
@@ -68,7 +68,7 @@
   <div class="modal"><div class="eyebrow" id="modalEyebrow">MISSION DEBRIEF</div><h2 id="modalTitle">ECHO made it!</h2><div id="modalBody"></div><div class="modal-foot" id="modalFoot"></div></div>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script>
+<script type="application/x-retired-prototype">
 (() => {
   "use strict";
   const $ = (id) => document.getElementById(id);
@@ -279,6 +279,393 @@
   $("modalBackdrop").addEventListener("click",(event)=>{if(event.target===$("modalBackdrop"))closeModal();});
   window.addEventListener("blur",clearKeys);
   updateXp();render();
+})();
+</script>
+<script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const canvas = $("world"), ctx = canvas.getContext("2d");
+  const keys = new Set();
+  const chapters = [
+    {title:"Teach Me to Move",name:"Awakening",map:"ECHO-7 / LABORATORY A",goal:{x:849,y:93},objective:"Drive ECHO to the cyan charging dock."},
+    {title:"Learning to See",name:"The Eyes",map:"ECHO-7 / STORAGE BAY",goal:{x:92,y:93},object:{x:817,y:100,label:"RED EMERGENCY PACKAGE",color:"#ff6b73"},objective:"Scan the red emergency package, collect it, then deliver it to the charging dock."},
+    {title:"Understanding the World",name:"The Explorer",map:"ECHO-7 / UNKNOWN WING",goal:{x:849,y:93},scans:[{x:120,y:475},{x:475,y:105},{x:825,y:500}],objective:"Scan the three marked locations to build the map, then reach the beacon."},
+    {title:"Making Intelligent Decisions",name:"The Navigator",map:"ECHO-7 / MEDICAL ROUTE",goal:{x:849,y:93},objective:"Calculate a safe A* route and start autonomous navigation to the medical centre."},
+    {title:"Interacting with the World",name:"The Helper",map:"ECHO-7 / MEDICAL CENTRE",goal:{x:849,y:93},object:{x:130,y:115,label:"MEDICINE: ANTIBIOTIC",color:"#ffc978"},objective:"Identify and pick up the antibiotic, then deliver it to the marked patient station."},
+    {title:"Autonomous Intelligence Test",name:"Final Mission",map:"ECHO-7 / RESTORATION ZONE",goal:{x:849,y:93},object:{x:825,y:500,label:"POWER CELL",color:"#b0f28f"},scans:[{x:120,y:475},{x:475,y:105},{x:825,y:500}],objective:"Map the unknown area, collect the power cell, avoid the moving hazard, and restore the station."}
+  ];
+  const baseWalls = [
+    {x:0,y:0,w:960,h:18},{x:0,y:582,w:960,h:18},{x:0,y:0,w:18,h:600},{x:942,y:0,w:18,h:600},
+    {x:198,y:375,w:152,h:32},{x:356,y:192,w:34,h:174},{x:477,y:382,w:174,h:32},
+    {x:557,y:151,w:118,h:30},{x:755,y:278,w:32,h:146},{x:73,y:174,w:116,h:30}
+  ];
+  const robot = {x:92,y:493,angle:-Math.PI/2,radius:17};
+  const goal = {x:849,y:93,radius:34};
+  let saved = loadSave(), chapter = 1, stage = 0, playing = false, finished = false;
+  let scans = [], carrying = false, objectScanned = false, path = [], auto = false;
+  let traveled = 0, blockedCooldown = 0, lastTime = 0, hazard = {x:480,y:285,dx:75};
+  const unlocked = () => {
+    let n=1;
+    while(n<6 && (saved.completedChapters || []).includes(n)) n++;
+    return n;
+  };
+  function loadSave() {
+    try {
+      const value=JSON.parse(localStorage.getItem("echo-progress-v1")) || {};
+      if(!Array.isArray(value.completedChapters)) value.completedChapters=value.completed?[1]:[];
+      value.xp=Number(value.xp)||0;
+      return value;
+    } catch { return {xp:0,completedChapters:[]}; }
+  }
+  function persist() {
+    try { localStorage.setItem("echo-progress-v1",JSON.stringify(saved)); }
+    catch { toast("Progress could not be saved in this browser."); }
+    $("xpTotal").textContent=String(saved.xp).padStart(3,"0");
+    renderChapters();
+  }
+  function toast(message) {
+    const el=$("toast");el.textContent=message;el.classList.add("show");
+    clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2200);
+  }
+  function activeWalls() {
+    const walls=baseWalls.slice();
+    if(chapter===6) walls.push({x:hazard.x-22,y:hazard.y-22,w:44,h:44,hazard:true});
+    return walls;
+  }
+  function circleHits(x,y,r,rect) {
+    const cx=Math.max(rect.x,Math.min(x,rect.x+rect.w));
+    const cy=Math.max(rect.y,Math.min(y,rect.y+rect.h));
+    return (x-cx)**2+(y-cy)**2<r*r;
+  }
+  function distance(a,b){return Math.hypot(a.x-b.x,a.y-b.y);}
+  function setOracle(title,text){$("oracleTitle").textContent=title;$("oracleText").textContent=text;}
+  function showScreen(name) {
+    ["menu","chapters","game"].forEach(id=>$(id).classList.toggle("active",id===name));
+    if(name!=="game"){playing=false;clearKeys();}
+    else {playing=true;lastTime=performance.now();}
+  }
+  function clearKeys(){keys.clear();document.querySelectorAll(".control-key.held").forEach(el=>el.classList.remove("held"));}
+  function renderChapters() {
+    const max=unlocked();
+    document.querySelectorAll("[data-chapter]").forEach(card=>{
+      const number=Number(card.dataset.chapter), done=(saved.completedChapters||[]).includes(number), open=number<=max;
+      card.classList.toggle("locked",!open);card.classList.toggle("available",open);card.classList.toggle("current",number===chapter);
+      card.setAttribute("aria-disabled",String(!open));
+      const badge=card.querySelector(".number");
+      badge.textContent=`CHAPTER ${String(number).padStart(2,"0")} · ${done?"COMPLETE":open?"AVAILABLE":"LOCKED"}`;
+      const lock=card.querySelector(".lock");
+      if(!open&&!lock){const span=document.createElement("span");span.className="lock";span.textContent="▣ LOCKED";card.prepend(span);}
+      if(open&&lock)lock.remove();
+    });
+    $("launchChapter").textContent=`ENTER CHAPTER ${String(Math.min(chapter,max)).padStart(2,"0")} →`;
+    $("launchChapter").disabled=chapter>max;
+    $("xpTotal").textContent=String(saved.xp).padStart(3,"0");
+  }
+  function selectChapter(number) {
+    if(number>unlocked()){toast("Complete the previous mission to unlock this chapter.");return;}
+    chapter=number;renderChapters();startMission(number);
+  }
+  function startMission(number=chapter) {
+    chapter=number;stage=0;scans=[];carrying=false;objectScanned=false;path=[];auto=false;traveled=0;finished=false;blockedCooldown=0;
+    robot.x=92;robot.y=493;robot.angle=-Math.PI/2;goal.x=chapters[chapter-1].goal.x;goal.y=chapters[chapter-1].goal.y;
+    hazard={x:480,y:285,dx:75};
+    const spec=chapters[chapter-1];
+    $("chapterEyebrow").textContent=`CHAPTER ${String(chapter).padStart(2,"0")} // ${spec.name.toUpperCase()}`;
+    $("missionHeading").textContent=spec.title;$("mapName").textContent=spec.map;
+    $("robotStatus").textContent="ONLINE";$("modeReadout").textContent=chapter===4?"MANUAL":"MANUAL";
+    $("batteryReadout").textContent="94%";$("batteryFill").style.width="94%";
+    $("collisionCount").textContent="00";$("missionPercent").textContent="0%";$("progressBar").style.width="0%";
+    $("pauseBtn").textContent="Ⅱ PAUSE";
+    $("objectiveNote").textContent=spec.objective.toUpperCase();
+    $("actionBtn").style.display=chapter===1?"none":"block";$("planBtn").style.display=chapter===4?"block":"none";
+    $("actionBtn").textContent=actionLabel();
+    setOracle(chapter===1?"BOOT SEQUENCE":"MISSION BRIEFING",chapter===1
+      ?"ECHO is awake, but its motors are new. Hold W or ↑ to move forward; A and D rotate. The cyan beam shows what the proximity sensor can detect."
+      :spec.objective+" Use the mission action button when you reach an interactive target.");
+    $("modalBackdrop").classList.remove("open");showScreen("game");draw();
+  }
+  function actionLabel() {
+    if(chapter===2) return stage===0?"◎ SCAN PACKAGE":stage===1?"▣ PICK UP PACKAGE":"✓ DELIVER PACKAGE";
+    if(chapter===3||chapter===6) return scans.length<(chapters[chapter-1].scans||[]).length?"◎ SCAN AREA":chapter===6&&!carrying?"▣ COLLECT POWER CELL":"◎ SCAN AREA";
+    if(chapter===5) return carrying?"✓ DELIVER MEDICINE":"▣ PICK UP MEDICINE";
+    return "◎ INTERACT";
+  }
+  function setStage(next,title,text) {
+    stage=next;setOracle(title,text);$("actionBtn").textContent=actionLabel();
+    $("missionPercent").textContent=`${Math.round(stageProgress()*100)}%`;
+    $("progressBar").style.width=$("missionPercent").textContent;
+  }
+  function stageProgress() {
+    if(chapter===1||chapter===4)return 0;
+    const count=chapters[chapter-1].scans?.length||0;
+    if(chapter===3)return scans.length/(count+1);
+    if(chapter===6)return scans.length/(count+2);
+    return stage/(chapter===2?2:1);
+  }
+  function sensorDistance(angle) {
+    for(let d=0;d<=180;d+=3) {
+      const x=robot.x+Math.cos(angle)*d,y=robot.y+Math.sin(angle)*d;
+      if(activeWalls().some(w=>x>=w.x&&x<=w.x+w.w&&y>=w.y&&y<=w.y+w.h))return d;
+    }
+    return 180;
+  }
+  function updateSensor() {
+    const d=sensorDistance(robot.angle);
+    $("distanceValue").textContent=d>=177?"—":`${Math.round(d)}m`;
+    $("sensorLabel").textContent=d<45?"Obstacle close":d<100?"Obstacle detected":"Path looks clear";
+    $("sensorLabel").style.color=d<45?"var(--amber)":"var(--lime)";
+  }
+  function interact() {
+    if(!playing||finished)return;
+    const spec=chapters[chapter-1];
+    if(chapter===2) {
+      if(stage===0&&distance(robot,spec.object)<115) {
+        objectScanned=true;setStage(1,"VISION DETECTION","Camera pixels contain colour and shape clues. ECHO classified the red parcel as the emergency package. Move close and pick it up.");
+      } else if(stage===0) setOracle("NOT IN VIEW","Move closer to the red package. A camera can only classify objects that are visible within its sensing range.");
+      else if(stage===1&&distance(robot,spec.object)<58) {
+        carrying=true;setStage(2,"OBJECT SECURED","The gripper actuator has picked up the identified package. Carry it to the cyan delivery dock.");
+      } else if(stage===1) setOracle("ALIGN TO PICK UP","Move within the highlighted package’s reach, then interact to simulate a grasp.");
+      else if(distance(robot,goal)<70)completeMission();
+      else setOracle("DELIVERY IN PROGRESS","The package is aboard. Reach the dock; the robot must transport the correct object to the destination.");
+    } else if(chapter===3||chapter===6) {
+      const locations=spec.scans;
+      const nearby=locations.map((p,i)=>({p,i,d:distance(robot,p)})).filter(item=>!scans.includes(item.i)&&item.d<95).sort((a,b)=>a.d-b.d)[0];
+      if(scans.length<locations.length&&nearby) {
+        scans.push(nearby.i);setOracle("MAP UPDATED",`Scan ${scans.length} of ${locations.length}: range measurements marked this area on the occupancy map. Mapping and localisation work together to estimate where ECHO is.`);
+        $("actionBtn").textContent=actionLabel();
+        $("missionPercent").textContent=`${Math.round(stageProgress()*100)}%`;$("progressBar").style.width=$("missionPercent").textContent;
+      } else if(scans.length<locations.length) setOracle("SCAN LOCATION NEEDED","Move to one of the pulsing cyan scan markers, then scan. The marker appears on the map.");
+      else if(chapter===6&&!carrying&&distance(robot,spec.object)<60) {
+        carrying=true;setOracle("POWER CELL SECURED","The power cell is safely in ECHO’s cargo bay. Avoid the moving service drone and reach the station core.");
+        $("actionBtn").textContent=actionLabel();
+      } else if(chapter===6&&!carrying) setOracle("COMPONENT NOT REACHED","The map is complete. Move next to the green power cell and interact to collect it.");
+      else setOracle("MAP SCAN COMPLETE","The map and position estimate now agree. Navigate to the goal marker.");
+    } else if(chapter===5) {
+      if(!carrying&&distance(robot,spec.object)<60) {
+        carrying=true;setOracle("MEDICINE SECURED","ECHO aligned with the antibiotic package and simulated a careful grasp. Deliver it to the patient station.");
+        $("actionBtn").textContent=actionLabel();
+      } else if(carrying&&distance(robot,goal)<70) completeMission();
+      else if(!carrying) setOracle("APPROACH THE MEDICINE","The target is the antibiotic. Move close and interact to pick it up; the other supplies are not the requested item.");
+      else setOracle("DELIVERY IN PROGRESS","Keep the antibiotic secured and take it to the patient station.");
+    }
+  }
+  function heuristic(a,b){return Math.abs(a.x-b.x)+Math.abs(a.y-b.y);}
+  function findPath() {
+    const cell=30, cols=32, rows=20;
+    const toCell=p=>({x:Math.max(1,Math.min(cols-2,Math.round(p.x/cell))),y:Math.max(1,Math.min(rows-2,Math.round(p.y/cell)))});
+    const start=toCell(robot),end=toCell(goal),key=p=>`${p.x},${p.y}`;
+    const open=[{...start,g:0,f:heuristic(start,end)}],came=new Map(),cost=new Map([[key(start),0]]),closed=new Set();
+    const dirs=[[1,0],[-1,0],[0,1],[0,-1]];
+    while(open.length) {
+      open.sort((a,b)=>a.f-b.f);const current=open.shift(),ck=key(current);
+      if(closed.has(ck))continue;
+      if(current.x===end.x&&current.y===end.y) {
+        const result=[current];let cursor=ck;
+        while(came.has(cursor)){const parent=came.get(cursor);result.push(parent);cursor=key(parent);}
+        return result.reverse().map(p=>({x:p.x*cell,y:p.y*cell}));
+      }
+      closed.add(ck);
+      for(const [dx,dy] of dirs) {
+        const next={x:current.x+dx,y:current.y+dy},nk=key(next);
+        if(next.x<1||next.x>=cols-1||next.y<1||next.y>=rows-1||closed.has(nk))continue;
+        const px=next.x*cell,py=next.y*cell;
+        if(activeWalls().some(w=>circleHits(px,py,robot.radius+3,w)))continue;
+        const ng=current.g+1;
+        if(ng<(cost.get(nk)??Infinity)){came.set(nk,current);cost.set(nk,ng);open.push({...next,g:ng,f:ng+heuristic(next,end)});}
+      }
+    }
+    return [];
+  }
+  function planRoute() {
+    path=findPath();auto=false;
+    if(!path.length){setOracle("NO SAFE ROUTE FOUND","The planner could not find a clear route on its occupancy grid. Check the map and try planning again.");return;}
+    $("modeReadout").textContent="A* PLANNED";
+    setOracle("A* ROUTE READY",`A* searched the grid and found a ${path.length}-step path. Start autonomous navigation, or use the route as a guide for manual driving.`);
+    $("planBtn").textContent="▶ START AUTONOMOUS";
+  }
+  function followRoute(dt) {
+    while(path.length&&distance(robot,path[0])<8)path.shift();
+    if(!path.length){auto=false;$("modeReadout").textContent="ARRIVED";completeMission();return;}
+    const point=path[0],angle=Math.atan2(point.y-robot.y,point.x-robot.x),delta=Math.atan2(Math.sin(angle-robot.angle),Math.cos(angle-robot.angle));
+    robot.angle+=Math.max(-2.8*dt,Math.min(2.8*dt,delta));
+    if(Math.abs(delta)<.35) {
+      const speed=100*dt,nx=robot.x+Math.cos(robot.angle)*speed,ny=robot.y+Math.sin(robot.angle)*speed;
+      if(activeWalls().some(w=>circleHits(nx,ny,robot.radius,w))) {
+        auto=false;$("modeReadout").textContent="RE-PLAN";setOracle("ROUTE BLOCKED","Feedback detected an obstacle on the planned path. The controller stopped; calculate a new route.");
+        $("planBtn").textContent="⌁ RE-PLAN A*";
+      } else {robot.x=nx;robot.y=ny;traveled+=speed;}
+    }
+  }
+  function update(dt) {
+    if(!playing||finished)return;
+    if(chapter===6){hazard.x=480+Math.sin(performance.now()/1150)*hazard.dx;}
+    if(auto){followRoute(dt);if(finished)return;}
+    else {
+      const turn=(keys.has("a")?-1:0)+(keys.has("d")?1:0);robot.angle+=turn*2.55*dt;
+      const direction=(keys.has("w")?1:0)-(keys.has("s")?1:0);
+      if(direction) {
+        const speed=132*dt*direction,nx=robot.x+Math.cos(robot.angle)*speed,ny=robot.y+Math.sin(robot.angle)*speed;
+        const obstacle=activeWalls().find(w=>circleHits(nx,ny,robot.radius,w));
+        if(!obstacle){robot.x=nx;robot.y=ny;traveled+=Math.abs(speed);}
+        else if(blockedCooldown<=0) {
+          blockedCooldown=.6;
+          if(obstacle.hazard){setOracle("MOVING HAZARD","A moving service drone crossed ECHO’s path. The bumper and controller stopped the robot. Wait for a safe opening, then continue.");}
+          else setOracle("MOTION BLOCKED","The collision system prevented ECHO from passing through that obstacle. Check the sensor, rotate to find a clear path, then try again.");
+        }
+      }
+    }
+    blockedCooldown=Math.max(0,blockedCooldown-dt);
+    if(chapter===1&&distance(robot,goal)<goal.radius+robot.radius*.65)completeMission();
+    if((chapter===2&&stage===2||chapter===5&&carrying)&&distance(robot,goal)<goal.radius+robot.radius*.65)completeMission();
+    if(chapter===3&&scans.length===chapters[2].scans.length&&distance(robot,goal)<goal.radius+robot.radius*.65)completeMission();
+    if(chapter===6&&scans.length===chapters[5].scans.length&&carrying&&distance(robot,goal)<goal.radius+robot.radius*.65)completeMission();
+    const progress=(chapter===1||chapter===4)
+      ?Math.max(0,Math.min(100,Math.round(100-distance(robot,goal)/Math.hypot(goal.x-92,goal.y-493)*100)))
+      :Math.round(Math.max(stageProgress(),(distance(robot,goal)<200?0.8:0))*100);
+    $("missionPercent").textContent=`${progress}%`;$("progressBar").style.width=`${progress}%`;
+    $("collisionCount").textContent=String(saved.collisions||0).padStart(2,"0");
+    updateSensor();
+  }
+  function completeMission() {
+    if(finished)return;
+    finished=true;playing=false;auto=false;clearKeys();$("robotStatus").textContent="MISSION COMPLETE";
+    const wasDone=(saved.completedChapters||[]).includes(chapter);
+    if(!wasDone){saved.completedChapters.push(chapter);saved.xp+=100;}else saved.xp+=25;
+    saved.completed=true;saved.stars=Math.max(saved.stars||0,3);persist();
+    const next=chapter<6?chapter+1:0;
+    const revelation=chapter===6
+      ?"MAYA // FINAL RECORDING: “I designed ECHO to preserve what humanity knows, and help people rebuild together. The future was never one robot working alone—it was knowledge shared.”"
+      :`MAYA // RECOVERED LOG: “Every careful action teaches ECHO something about the world. Keep going; the station still has a future.”`;
+    $("missionPercent").textContent="100%";$("progressBar").style.width="100%";$("robotStatus").textContent="ONLINE";
+    const body=`<p class="success-badge">MISSION COMPLETE · 3 / 3 STARS · +${wasDone?25:100} XP</p><p>${chapterLesson()}</p><p><b>${revelation.split(":")[0]}:</b>${revelation.split(":").slice(1).join(":")}</p>`;
+    modal(chapter===6?"Humanity’s signal, recovered.":"Mission complete, engineer.",body,[
+      ...(next?[{label:`NEXT CHAPTER ${String(next).padStart(2,"0")} →`,primary:true,action:()=>startMission(next)}]:[]),
+      {label:"CHAPTER SELECT",action:()=>{closeModal();renderChapters();showScreen("chapters");}}
+    ]);
+  }
+  function chapterLesson() {
+    return [
+      "ECHO reached the charging station. Motor actuators turned control signals into movement; proximity sensing and collision feedback helped it move safely.",
+      "The camera simulation used colour and shape cues to identify the red emergency package. Detection is sensing; identifying what the pixels mean is perception.",
+      "Range scans filled the occupancy grid and helped estimate ECHO’s location. Mapping and localisation improve one another as new observations arrive.",
+      "A* compared possible grid routes and selected a safe path. Autonomous control followed waypoints; feedback would allow replanning if the route changed.",
+      "ECHO aligned its gripper, collected the requested medicine, and transported it to the patient station. Manipulation needs sensing, alignment, and careful action.",
+      "ECHO combined mapping, object perception, route planning, motor control, hazard avoidance, and feedback to restore the station."
+    ][chapter-1];
+  }
+  function modal(title,body,buttons) {
+    $("modalTitle").textContent=title;$("modalBody").innerHTML=body;
+    const foot=$("modalFoot");foot.replaceChildren();
+    buttons.forEach(item=>{const b=document.createElement("button");b.className="btn"+(item.primary?" primary":"");b.textContent=item.label;b.addEventListener("click",item.action);foot.appendChild(b);});
+    $("modalBackdrop").classList.add("open");
+  }
+  function closeModal(){$("modalBackdrop").classList.remove("open");}
+  function draw() {
+    ctx.clearRect(0,0,960,600);ctx.fillStyle="#0a1825";ctx.fillRect(0,0,960,600);
+    ctx.fillStyle="#1d3445";ctx.fillRect(18,18,924,564);ctx.strokeStyle="#102536";ctx.lineWidth=1;
+    for(let x=18;x<960;x+=40){ctx.beginPath();ctx.moveTo(x,18);ctx.lineTo(x,582);ctx.stroke();}
+    for(let y=18;y<600;y+=40){ctx.beginPath();ctx.moveTo(18,y);ctx.lineTo(942,y);ctx.stroke();}
+    ctx.strokeStyle="#234257";ctx.strokeRect(18,18,924,564);
+    ctx.fillStyle="#50758a";ctx.font="10px monospace";ctx.fillText(chapters[chapter-1].map,42,48);
+    activeWalls().forEach(w=>{
+      ctx.fillStyle=w.hazard?"#914b4f":"#294354";ctx.fillRect(w.x,w.y,w.w,w.h);
+      if(w.hazard){ctx.fillStyle="#ffc978";ctx.fillRect(w.x+7,w.y+7,w.w-14,w.h-14);}
+      else {ctx.fillStyle="#36566a";ctx.fillRect(w.x+3,w.y+3,Math.max(0,w.w-6),4);}
+    });
+    const pulse=.5+.5*Math.sin(performance.now()/420);
+    if(chapter===3||chapter===6) chapters[chapter-1].scans.forEach((point,index)=>{
+      if(scans.includes(index))return;
+      ctx.strokeStyle=`rgba(92,225,230,${.35+pulse*.5})`;ctx.lineWidth=2;ctx.beginPath();ctx.arc(point.x,point.y,19+pulse*5,0,Math.PI*2);ctx.stroke();
+      ctx.fillStyle="#b4fbf5";ctx.font="9px monospace";ctx.textAlign="center";ctx.fillText(`SCAN ${index+1}`,point.x,point.y+34);
+    });
+    const spec=chapters[chapter-1];
+    if(spec.object&&!(chapter===2&&carrying)&&!(chapter===5&&carrying)&&!(chapter===6&&carrying)) {
+      const obj=spec.object;ctx.save();ctx.translate(obj.x,obj.y);ctx.rotate(.2);
+      ctx.fillStyle=obj.color;ctx.shadowColor=obj.color;ctx.shadowBlur=15;ctx.fillRect(-18,-15,36,30);ctx.shadowBlur=0;
+      ctx.fillStyle="#102030";ctx.font="bold 9px monospace";ctx.textAlign="center";ctx.fillText(chapter===5?"Rx":chapter===6?"⚡":"+",0,4);ctx.restore();
+      ctx.fillStyle="#d8eaf2";ctx.font="9px monospace";ctx.textAlign="center";ctx.fillText(objectScanned?"RED PACKAGE":obj.label,obj.x,obj.y+29);
+      if(chapter===2&&objectScanned){ctx.strokeStyle="#ff7f87";ctx.beginPath();ctx.arc(obj.x,obj.y,26,0,Math.PI*2);ctx.stroke();}
+    }
+    if(path.length) {
+      ctx.strokeStyle="#a8e6a1";ctx.lineWidth=3;ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(robot.x,robot.y);path.forEach(p=>ctx.lineTo(p.x,p.y));ctx.stroke();ctx.setLineDash([]);
+    }
+    ctx.save();ctx.translate(goal.x,goal.y);ctx.fillStyle=`rgba(92,225,230,${.08+pulse*.08})`;ctx.beginPath();ctx.arc(0,0,48,0,Math.PI*2);ctx.fill();
+    ctx.strokeStyle="#5ce1e6";ctx.lineWidth=2;ctx.beginPath();ctx.arc(0,0,35,0,Math.PI*2);ctx.stroke();ctx.fillStyle="#b4fbf5";ctx.font="bold 14px monospace";ctx.textAlign="center";ctx.fillText(chapter===4?"✚":chapter===5?"⌂":chapter===6?"⚡":"⚡",0,5);
+    ctx.fillStyle="#83dfe1";ctx.font="9px monospace";ctx.fillText(chapter===4?"MEDICAL":chapter===5?"PATIENT":chapter===6?"CORE":"CHARGE",0,54);ctx.restore();
+    if(carrying){ctx.fillStyle="#ffc978";ctx.font="10px monospace";ctx.textAlign="left";ctx.fillText("CARGO: SECURED",38,70);}
+    const rays=[-.45,0,.45];rays.forEach((offset,index)=>{
+      const angle=robot.angle+offset,d=sensorDistance(angle);ctx.strokeStyle=d<55?"rgba(255,201,120,.72)":"rgba(92,225,230,.38)";ctx.lineWidth=index===1?2:1;
+      ctx.beginPath();ctx.moveTo(robot.x+Math.cos(angle)*20,robot.y+Math.sin(angle)*20);ctx.lineTo(robot.x+Math.cos(angle)*Math.min(d,135),robot.y+Math.sin(angle)*Math.min(d,135));ctx.stroke();
+    });
+    ctx.save();ctx.translate(robot.x,robot.y);ctx.rotate(robot.angle);ctx.shadowColor="#4dd8e5";ctx.shadowBlur=18;ctx.fillStyle="#59d3dc";ctx.beginPath();ctx.roundRect(-17,-15,34,30,9);ctx.fill();ctx.shadowBlur=0;
+    ctx.fillStyle="#153447";ctx.beginPath();ctx.roundRect(-10,-9,20,18,5);ctx.fill();ctx.fillStyle="#b7fcf4";ctx.beginPath();ctx.moveTo(13,0);ctx.lineTo(4,-5);ctx.lineTo(4,5);ctx.closePath();ctx.fill();ctx.restore();
+    ctx.fillStyle="#d8f6f7";ctx.font="10px monospace";ctx.textAlign="center";ctx.fillText("ECHO",robot.x,robot.y+31);
+  }
+  function loop(now=0) {
+    const dt=Math.min(.04,(now-lastTime)/1000||0);lastTime=now;update(dt);draw();requestAnimationFrame(loop);
+  }
+  function hint() {
+    if(chapter===2)setOracle("ENGINEER’S HINT",stage===0?"Drive toward the red parcel until it is in range, then use Scan Package. The camera must detect it before the gripper can collect it.":"The parcel is secured. Follow the cyan dock marker and use the proximity beam to avoid the shelves.");
+    else if(chapter===3||chapter===6)setOracle("ENGINEER’S HINT","The pulsing circles are scan landmarks. Visit each one and scan; new observations fill the occupancy map and refine ECHO’s location.");
+    else if(chapter===4)setOracle("ENGINEER’S HINT","Use Plan Route to run A* on the grid, then start autonomous navigation. The green line is the route computed from the current map.");
+    else if(chapter===5)setOracle("ENGINEER’S HINT","Approach the amber medicine box and interact to pick it up. Then drive to the patient marker with the cargo aboard.");
+    else setOracle("ENGINEER’S HINT","Use short forward movements and rotate to inspect the room. When the sensor reading gets small, turn away from the obstacle.");
+  }
+  const modules=[
+    ["Perception","Interprets sensor data.","Camera pixels → detected red package."],
+    ["World understanding","Builds a map and estimates position.","Range scans → occupancy grid + location."],
+    ["Decision & planning","Chooses goals and routes.","Goal + map → planned path."],
+    ["Control & action","Turns plans into motor or gripper commands.","Movement command → wheel speeds."],
+    ["Feedback & learning","Uses outcomes to adjust behaviour.","Unexpected obstacle → stop or re-plan."]
+  ];
+  function openBrain() {
+    const cards=modules.map(([name,purpose,example],i)=>`<button class="module-card" data-module="${i}"><strong>${name}</strong><span>${purpose}</span></button>`).join("");
+    modal("Neural Command Centre",`<p>This simplified learning model is not one universal design for all robots. Feedback can influence perception, planning and control.</p><div class="module-grid">${cards}</div><p id="moduleDetail">Select a module to inspect its example.</p>`,[{label:"CLOSE",action:closeModal}]);
+    document.querySelectorAll("[data-module]").forEach(button=>button.addEventListener("click",()=>{
+      const [name,purpose,example]=modules[Number(button.dataset.module)];$("moduleDetail").innerHTML=`<b style="color:var(--cyan)">${name}</b><br>${purpose}<br><span style="color:#91a9bb">${example}</span>`;
+    }));
+  }
+  $("startBtn").addEventListener("click",()=>{chapter=Math.min(unlocked(),6);renderChapters();showScreen("chapters");});
+  $("launchChapter").addEventListener("click",()=>{if(chapter<=unlocked())startMission(chapter);});
+  document.querySelectorAll("[data-chapter]").forEach(card=>card.addEventListener("click",()=>selectChapter(Number(card.dataset.chapter))));
+  $("downloadBtn").addEventListener("click",()=>{
+    const source="<!doctype html>\n"+document.documentElement.outerHTML,link=document.createElement("a");
+    link.href=URL.createObjectURL(new Blob([source],{type:"text/html"}));link.download="ECHO-The-Last-Robot-on-Earth.html";link.click();URL.revokeObjectURL(link.href);toast("Standalone game downloaded.");
+  });
+  $("brainBtn").addEventListener("click",openBrain);$("brainOpen").addEventListener("click",openBrain);
+  $("hintBtn").addEventListener("click",hint);$("actionBtn").addEventListener("click",interact);
+  $("planBtn").addEventListener("click",()=>{
+    if(chapter!==4)return;
+    if(path.length&&!auto){auto=true;$("modeReadout").textContent="AUTONOMOUS";$("robotStatus").textContent="NAVIGATING";$("planBtn").textContent="■ STOP AUTO";setOracle("AUTONOMOUS NAVIGATION","ECHO is following A* waypoints using its control loop. Press the route button again to pause and inspect the path.");}
+    else if(auto){auto=false;$("modeReadout").textContent="PAUSED";$("robotStatus").textContent="ONLINE";$("planBtn").textContent="▶ RESUME ROUTE";}
+    else planRoute();
+  });
+  $("stopBtn").addEventListener("click",()=>{auto=false;clearKeys();$("robotStatus").textContent="STOPPED";setOracle("EMERGENCY STOP","Motors stopped immediately. A stop command interrupts the control signal so motion can be made safe.");});
+  $("restartBtn").addEventListener("click",()=>startMission(chapter));
+  $("menuBtn").addEventListener("click",()=>showScreen("menu"));
+  $("pauseBtn").addEventListener("click",()=>{
+    if(!playing){playing=true;$("pauseBtn").textContent="Ⅱ PAUSE";$("robotStatus").textContent="ONLINE";}
+    else{playing=false;auto=false;clearKeys();$("pauseBtn").textContent="▶ RESUME";$("robotStatus").textContent="PAUSED";}
+  });
+  document.querySelectorAll("[data-screen]").forEach(button=>button.addEventListener("click",()=>showScreen(button.dataset.screen)));
+  document.addEventListener("keydown",event=>{
+    const raw=event.key.toLowerCase(),key=({arrowup:"w",arrowdown:"s",arrowleft:"a",arrowright:"d"})[raw]||raw;
+    if(["w","a","s","d"," "].includes(key))event.preventDefault();
+    if(key===" "){auto=false;clearKeys();$("robotStatus").textContent="STOPPED";setOracle("EMERGENCY STOP","Motors stopped immediately. The controller halted movement.");return;}
+    if(["w","a","s","d"].includes(key)&&playing&&!auto){keys.add(key);document.querySelector(`[data-key="${key}"]`)?.classList.add("held");}
+  });
+  document.addEventListener("keyup",event=>{
+    const raw=event.key.toLowerCase(),key=({arrowup:"w",arrowdown:"s",arrowleft:"a",arrowright:"d"})[raw]||raw;
+    keys.delete(key);document.querySelector(`[data-key="${key}"]`)?.classList.remove("held");
+  });
+  document.querySelectorAll("[data-key]").forEach(button=>{
+    const key=button.dataset.key;button.addEventListener("pointerdown",event=>{event.preventDefault();if(playing&&!auto){keys.add(key);button.classList.add("held");}});
+    ["pointerup","pointerleave","pointercancel"].forEach(type=>button.addEventListener(type,()=>{keys.delete(key);button.classList.remove("held");}));
+  });
+  $("modalBackdrop").addEventListener("click",event=>{if(event.target===$("modalBackdrop"))closeModal();});
+  window.addEventListener("blur",clearKeys);
+  $("xpTotal").textContent=String(saved.xp).padStart(3,"0");renderChapters();loop();
 })();
 </script>
 </body>
